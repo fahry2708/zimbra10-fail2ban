@@ -1,0 +1,5 @@
+Dec 11 18:06:45 mail postfix/smtps/smtpd[1653450]: warning: unknown[203.0.113.10]: SASL LOGIN authentication failed: authentication failure, sasl_username=bosco1
+Dec 11 18:07:01 mail postfix/submission/smtpd[1653451]: warning: unknown[203.0.113.11]: SASL PLAIN authentication failed: authentication failure, sasl_username=admin
+Dec 11 18:07:30 mail postfix/smtpd[1653452]: warning: host.example.net[203.0.113.12]: SASL LOGIN authentication failed: UGFzc3dvcmQ6
+Dec 11 18:08:00 mail saslauthd[1234]: auth_zimbra: tt auth failed: authentication failed for [tt]
+Dec 11 18:09:00 mail postfix/smtpd[1653453]: NOQUEUE: reject: RCPT from unknown[203.0.113.13]: 554 5.7.1 <x@example.org>: Relay access denied

@@ -1,0 +1,19 @@
+[zimbra-smtp]
+enabled  = true
+filter   = zimbra-smtp
+port     = 25,465,587
+logpath  = /var/log/zimbra.log
+maxretry = 3
+findtime = 86400
+bantime  = 86400
+action   = route
+
+[zimbra-web]
+enabled  = true
+filter   = zimbra-web
+port     = 80,443,7071,9071
+logpath  = /opt/zimbra/log/mailbox.log
+maxretry = 5
+findtime = 86400
+bantime  = 86400
+action   = route

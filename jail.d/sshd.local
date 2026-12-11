@@ -1,0 +1,15 @@
+# SSH brute-force protection (uses fail2ban's built-in sshd filter).
+# mode = aggressive also counts pre-auth disconnects, bad key exchanges and
+# "Connection closed by authenticating user" (key/scan attempts), not only "Failed password".
+#
+# Whitelist your own/jump-host IPs BEFORE enabling: install.sh writes them to
+# jail.d/00-ignoreip.local (IGNOREIP="..." ./install.sh), plus the IP you are connected from.
+[sshd]
+enabled   = true
+backend   = systemd
+mode      = aggressive
+port      = ssh
+maxretry  = 5
+findtime  = 3600
+bantime   = 604800
+action    = route

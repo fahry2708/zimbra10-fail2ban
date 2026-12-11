@@ -1,0 +1,7 @@
+Dec 11 03:12:01 mail sshd[2001]: Invalid user oracle from 203.0.113.30 port 50122
+Dec 11 03:12:02 mail sshd[2001]: Connection closed by invalid user oracle 203.0.113.30 port 50122 [preauth]
+Dec 11 03:12:10 mail sshd[2002]: Failed password for root from 203.0.113.31 port 50200 ssh2
+Dec 11 03:12:20 mail sshd[2003]: Connection closed by authenticating user root 203.0.113.32 port 50300 [preauth]
+Dec 11 03:12:30 mail sshd[2004]: Unable to negotiate with 203.0.113.33 port 50400: no matching key exchange method found. Their offer: diffie-hellman-group1-sha1 [preauth]
+Dec 11 03:13:00 mail sshd[2005]: Accepted publickey for root from 198.51.100.5 port 50500 ssh2: ED25519 SHA256:abcdef
+Dec 11 03:13:00 mail sshd[2005]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
